@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <title>My favorite movies to watch</title> 
+    <script src="script.js"></script>    
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>My favorite movies to watch 1</h1>          
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <h3>Titles</h3>
+            <ul id="moviesList">
+                <li><input type="checkbox">The Matrix</li>
+                <li><input type="checkbox">Indiana Jones</li>
+                <li><input type="checkbox">Casino Royal</li>                
+            </ul>
+            <button>Delete selected</button>
+
+            <h3>Add movie</h3>
+            Title: <input type="text" id="inputTitle"><br>
+            Year: <input type="text" id="inputYear"><br>
+            Actors: <input type="text" id="inputActors"><br>          
+            <button onclick="addMovie()">Add</button>            
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            My Movie Database. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
